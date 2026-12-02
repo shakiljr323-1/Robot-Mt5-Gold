@@ -1,0 +1,6 @@
+{
+  "name": "QuantForge MT5",
+  "description": "MetaTrader 5 Expert Advisor builder, visual SMC and 21/50 MA strategy simulator, MQL5 code generator, and risk-reward optimizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
